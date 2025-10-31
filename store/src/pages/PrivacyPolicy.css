@@ -1,0 +1,435 @@
+/* Privacy Policy Page Styles */
+.privacy-page-main {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff7f6 0%, #ffffff 50%, #f8f9fa 100%);
+}
+
+.privacy-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Hero Section */
+.privacy-hero-section {
+  background: linear-gradient(135deg, #ff4c4c 0%, #e33f3f 100%);
+  color: white;
+  padding: 80px 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.privacy-hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" fill="%23ffffff" opacity="0.1"><polygon points="1000,100 1000,0 0,100"/></svg>');
+  background-size: cover;
+}
+
+.privacy-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.privacy-hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.privacy-hero-subtitle {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+  font-weight: 300;
+}
+
+.privacy-update-info {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 1rem 2rem;
+  border-radius: 25px;
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.privacy-update-label {
+  font-weight: 600;
+  opacity: 0.9;
+}
+
+.privacy-update-date {
+  font-weight: 700;
+  background: white;
+  color: #ff4c4c;
+  padding: 0.3rem 1rem;
+  border-radius: 15px;
+}
+
+/* Practices Section */
+.privacy-practices-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.privacy-section-title {
+  font-size: 2.5rem;
+  text-align: center;
+  color: #222222;
+  margin-bottom: 3rem;
+  font-weight: 700;
+}
+
+.privacy-practices-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.privacy-practice-card {
+  background: #f8f9fa;
+  padding: 2.5rem;
+  border-radius: 15px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.privacy-practice-card:hover {
+  background: white;
+  border-color: #ff4c4c;
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.privacy-practice-icon {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.privacy-practice-title {
+  font-size: 1.4rem;
+  color: #222222;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.privacy-practice-description {
+  color: #666666;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Content Section */
+.privacy-content-section {
+  padding: 80px 0;
+  background: #f8f9fa;
+}
+
+.privacy-content-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.privacy-intro {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 15px;
+  margin-bottom: 3rem;
+  border-left: 4px solid #ff4c4c;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.privacy-intro p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #666666;
+  margin: 0;
+}
+
+.privacy-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  margin-bottom: 4rem;
+}
+
+.privacy-section {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.privacy-section:hover {
+  border-color: #ff4c4c;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.privacy-section-title {
+  font-size: 1.5rem;
+  color: #222222;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  text-align: left;
+}
+
+.privacy-section-title::before {
+  content: '';
+  width: 4px;
+  height: 25px;
+  background: #ff4c4c;
+  border-radius: 2px;
+}
+
+.privacy-section-content {
+  color: #666666;
+  line-height: 1.7;
+}
+
+.privacy-section-content p {
+  margin-bottom: 1rem;
+}
+
+.privacy-section-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* Summary Section */
+.privacy-summary {
+  background: linear-gradient(135deg, #ff4c4c, #e33f3f);
+  color: white;
+  padding: 3rem;
+  border-radius: 20px;
+  margin-bottom: 3rem;
+}
+
+.privacy-summary h3 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+.privacy-commitments {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.privacy-commitment {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 1.5rem;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.commitment-icon {
+  font-size: 1.5rem;
+  margin-top: 0.2rem;
+}
+
+.commitment-content h4 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.commitment-content p {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Consent Section */
+.privacy-consent {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 15px;
+  text-align: center;
+  border: 2px dashed #ff4c4c;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.privacy-consent-content h3 {
+  font-size: 1.5rem;
+  color: #222222;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.privacy-consent-content p {
+  color: #666666;
+  line-height: 1.6;
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+/* Contact Section */
+.privacy-contact-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.privacy-contact-content {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.privacy-contact-content h2 {
+  font-size: 2.5rem;
+  color: #222222;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.privacy-contact-content p {
+  font-size: 1.2rem;
+  color: #666666;
+  margin-bottom: 3rem;
+}
+
+.privacy-contact-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.privacy-contact-option {
+  background: #f8f9fa;
+  padding: 2.5rem;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.privacy-contact-option:hover {
+  background: white;
+  border-color: #ff4c4c;
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.privacy-contact-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.privacy-contact-info h4 {
+  font-size: 1.3rem;
+  color: #222222;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.privacy-contact-info p {
+  color: #ff4c4c;
+  font-weight: 600;
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+.privacy-contact-note {
+  font-size: 0.9rem;
+  color: #666666;
+  font-weight: normal;
+  font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+  .privacy-practices-grid,
+  .privacy-commitments,
+  .privacy-contact-options {
+    grid-template-columns: 1fr;
+  }
+  
+  .privacy-hero-title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .privacy-hero-section,
+  .privacy-practices-section,
+  .privacy-content-section,
+  .privacy-contact-section {
+    padding: 60px 0;
+  }
+  
+  .privacy-container {
+    padding: 0 15px;
+  }
+  
+  .privacy-hero-title {
+    font-size: 2rem;
+  }
+  
+  .privacy-hero-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .privacy-section,
+  .privacy-practice-card,
+  .privacy-contact-option {
+    padding: 2rem;
+  }
+  
+  .privacy-summary {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .privacy-hero-title {
+    font-size: 1.8rem;
+  }
+  
+  .privacy-section-title {
+    font-size: 1.3rem;
+  }
+  
+  .privacy-update-info {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+  
+  .privacy-intro,
+  .privacy-section,
+  .privacy-practice-card,
+  .privacy-contact-option {
+    padding: 1.5rem;
+  }
+  
+  .privacy-commitment {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.8rem;
+  }
+  
+  .commitment-icon {
+    margin-top: 0;
+  }
+}

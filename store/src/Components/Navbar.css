@@ -1,0 +1,373 @@
+/* Base Navbar */
+.navbar {
+  background: linear-gradient(135deg, #ffffff 0%, #fff7f6 100%);
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid rgba(255, 76, 76, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(10px);
+}
+
+.nav-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1.5rem;
+  height: 70px;
+  position: relative;
+  gap: 1rem;
+}
+
+/* Left: logo + name */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.nav-logo:hover {
+  transform: translateY(-1px);
+}
+
+.logo {
+  height: 40px;
+  width: auto;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.brand-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #ff4c4c, #e33f3f);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0;
+  letter-spacing: -0.5px;
+  white-space: nowrap;
+}
+
+/* Center: Search Bar - FIXED RESPONSIVE */
+.nav-center {
+  flex: 1;
+  max-width: 600px;
+  min-width: 200px;
+  margin: 0 2rem;
+}
+
+/* Search Bar Container */
+.search-container {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.search-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.75rem 3rem 0.75rem 1rem;
+  border: 2px solid rgba(0, 0, 0, 0.1);
+  border-radius: 25px;
+  font-size: 0.95rem;
+  background: #ffffff;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #ff4c4c;
+  box-shadow: 0 4px 20px rgba(255, 76, 76, 0.15);
+  transform: translateY(-1px);
+}
+
+.search-input::placeholder {
+  color: #999;
+}
+
+.search-button {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: linear-gradient(135deg, #ff4c4c, #e33f3f);
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.search-button:hover {
+  transform: translateY(-50%) scale(1.1);
+  box-shadow: 0 4px 15px rgba(255, 76, 76, 0.4);
+}
+
+.search-icon {
+  font-size: 1.1rem;
+}
+
+/* Search Results Dropdown */
+.search-results {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  max-height: 300px;
+  overflow-y: auto;
+  z-index: 1000;
+  margin-top: 8px;
+}
+
+.search-result-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  color: inherit;
+}
+
+.search-result-item:hover {
+  background: rgba(255, 76, 76, 0.05);
+}
+
+.search-result-item:last-child {
+  border-bottom: none;
+}
+
+.search-result-image {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.search-result-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.search-result-name {
+  font-weight: 600;
+  color: #222222;
+  margin-bottom: 0.25rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.search-result-price {
+  color: #ff4c4c;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.no-results {
+  padding: 2rem 1rem;
+  text-align: center;
+  color: #666666;
+  font-style: italic;
+}
+
+/* Right: search toggle only */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+/* Search Toggle (mobile) - hidden on desktop */
+.search-toggle {
+  display: none; /* desktop default: hidden */
+  background: transparent;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 6px;
+  transition: all 0.25s ease;
+  color: #222222;
+}
+
+.search-toggle:hover {
+  background: rgba(255, 76, 76, 0.06);
+  color: #ff4c4c;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* Tablet */
+@media (max-width: 968px) {
+  .nav-container {
+    padding: 0 1rem;
+    gap: 0.75rem;
+  }
+  
+  .brand-name {
+    font-size: 1.25rem;
+  }
+  
+  .nav-center {
+    margin: 0 1rem;
+    max-width: 400px;
+  }
+  
+  .search-input {
+    padding: 0.65rem 2.5rem 0.65rem 0.875rem;
+    font-size: 0.9rem;
+  }
+  
+  .search-button {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .nav-container {
+    padding: 0 1rem;
+    height: 60px;
+  }
+  
+  /* show search-toggle on mobile instead of hamburger */
+  .search-toggle {
+    display: block;
+  }
+
+  /* nav-center collapsed by default, shown when .active is present */
+  .nav-center {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 1rem;
+    background: #ffffff;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    display: none;
+  }
+  
+  .nav-center.active {
+    display: block;
+  }
+  
+  .search-container {
+    max-width: none;
+  }
+  
+  .search-input {
+    border-radius: 12px;
+    padding: 1rem 3rem 1rem 1rem;
+    font-size: 1rem;
+  }
+  
+  .search-button {
+    width: 40px;
+    height: 40px;
+    right: 12px;
+  }
+  
+  .brand-name {
+    font-size: 1.1rem;
+  }
+  
+  .logo {
+    height: 35px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .nav-container {
+    padding: 0 0.75rem;
+  }
+  
+  .nav-left {
+    gap: 0.5rem;
+  }
+  
+  .brand-name {
+    font-size: 1rem;
+  }
+  
+  .logo {
+    height: 30px;
+  }
+  
+  .nav-center {
+    padding: 0.75rem;
+  }
+  
+  .search-input {
+    padding: 0.875rem 2.75rem 0.875rem 0.875rem;
+  }
+}
+
+/* Extra Small Mobile */
+/* NOTE: keep brand-name visible on very small screens (user asked) */
+@media (max-width: 360px) {
+  .nav-logo {
+    gap: 0;
+  }
+  .brand-name {
+    display: inline-block;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .nav-logo,
+  .search-input,
+  .search-button,
+  .search-toggle {
+    transition: none;
+  }
+}
+
+/* Focus styles for keyboard navigation */
+.nav-logo:focus-visible,
+.search-toggle:focus-visible,
+.search-input:focus-visible,
+.search-button:focus-visible {
+  outline: 2px solid #ff4c4c;
+  outline-offset: 2px;
+}
+
+/* Dark Mode Support - REMOVED */
+/* All dark mode related media queries have been removed as requested */

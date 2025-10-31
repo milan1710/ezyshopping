@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Reset all default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Remove default list styles */
+ul, ol {
+  list-style: none;
+}
+
+/* Remove link underline and default color */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Make images responsive */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Remove default input, button styles */
+button,
+input,
+textarea,
+select {
+  border: none;
+  outline: none;
+  background: none;
+  font: inherit;
+}
+
+/* Body base setup */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif; /* optional */
+  background-color: #fff;
+  color: #000;
+}
+
+/* Optional: Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}

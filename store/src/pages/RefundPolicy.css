@@ -1,0 +1,626 @@
+/* Refund Policy Page Styles */
+.refund-page-main {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff7f6 0%, #ffffff 50%, #f8f9fa 100%);
+}
+
+.refund-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Hero Section */
+.refund-hero-section {
+  background: linear-gradient(135deg, #ff4c4c 0%, #e33f3f 100%);
+  color: white;
+  padding: 80px 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.refund-hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" fill="%23ffffff" opacity="0.1"><polygon points="1000,100 1000,0 0,100"/></svg>');
+  background-size: cover;
+}
+
+.refund-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.refund-hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.refund-hero-subtitle {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+  font-weight: 300;
+}
+
+.refund-highlights {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.refund-highlight {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 1rem 1.5rem;
+  border-radius: 25px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  font-weight: 600;
+}
+
+.refund-highlight-icon {
+  font-size: 1.2rem;
+}
+
+.refund-update-info {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 1rem 2rem;
+  border-radius: 25px;
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.refund-update-label {
+  font-weight: 600;
+  opacity: 0.9;
+}
+
+.refund-update-date {
+  font-weight: 700;
+  background: white;
+  color: #ff4c4c;
+  padding: 0.3rem 1rem;
+  border-radius: 15px;
+}
+
+/* FAQ Section */
+.refund-faq-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.refund-section-title {
+  font-size: 2.5rem;
+  text-align: center;
+  color: #222222;
+  margin-bottom: 3rem;
+  font-weight: 700;
+}
+
+.refund-faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.refund-faq-card {
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  border-left: 4px solid #ff4c4c;
+}
+
+.refund-faq-card:hover {
+  background: white;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.refund-faq-question {
+  font-size: 1.2rem;
+  color: #222222;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.refund-faq-answer {
+  color: #666666;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Payment Methods Section */
+.refund-methods-section {
+  padding: 80px 0;
+  background: #f8f9fa;
+}
+
+.refund-methods-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.refund-method-card {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 15px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.refund-method-card:hover {
+  border-color: #ff4c4c;
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+.refund-method-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.refund-method-name {
+  font-size: 1.4rem;
+  color: #222222;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.refund-method-time {
+  font-size: 1.1rem;
+  color: #ff4c4c;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  padding: 0.5rem 1rem;
+  background: #fff5f5;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.refund-method-process {
+  color: #666666;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Timeline Section */
+.refund-timeline-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.refund-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  position: relative;
+}
+
+.refund-timeline::before {
+  content: '';
+  position: absolute;
+  left: 30px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #ff4c4c;
+  opacity: 0.3;
+}
+
+.refund-timeline-item {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  position: relative;
+}
+
+.refund-timeline-marker {
+  position: relative;
+  z-index: 2;
+}
+
+.refund-timeline-number {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #ff4c4c, #e33f3f);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  box-shadow: 0 5px 15px rgba(255, 76, 76, 0.3);
+}
+
+.refund-timeline-content {
+  flex: 1;
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 15px;
+  border-left: 4px solid #ff4c4c;
+}
+
+.refund-timeline-stage {
+  font-size: 1.3rem;
+  color: #222222;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.refund-timeline-time {
+  color: #ff4c4c;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.refund-timeline-description {
+  color: #666666;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Policy Section */
+.refund-policy-section {
+  padding: 80px 0;
+  background: #f8f9fa;
+}
+
+.refund-policy-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.refund-policy-intro {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 15px;
+  margin-bottom: 3rem;
+  border-left: 4px solid #ff4c4c;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.refund-policy-intro p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #666666;
+  margin: 0;
+}
+
+.refund-policy-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  margin-bottom: 4rem;
+}
+
+.refund-policy-section {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.refund-policy-section:hover {
+  border-color: #ff4c4c;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.refund-policy-section-title {
+  font-size: 1.5rem;
+  color: #222222;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.refund-policy-section-title::before {
+  content: '';
+  width: 4px;
+  height: 25px;
+  background: #ff4c4c;
+  border-radius: 2px;
+}
+
+.refund-policy-section-content {
+  color: #666666;
+  line-height: 1.7;
+}
+
+.refund-policy-section-content p {
+  margin-bottom: 1rem;
+}
+
+.refund-policy-section-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* Important Info Section */
+.refund-important-info {
+  background: linear-gradient(135deg, #fff3f3, #ffe6e6);
+  padding: 2.5rem;
+  border-radius: 15px;
+  border: 2px solid #ff4c4c;
+}
+
+.refund-important-info h3 {
+  font-size: 1.5rem;
+  color: #222222;
+  margin-bottom: 2rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.refund-info-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.refund-info-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border-left: 3px solid #ff4c4c;
+}
+
+.refund-info-icon {
+  font-size: 1.5rem;
+  margin-top: 0.2rem;
+}
+
+.refund-info-content h4 {
+  font-size: 1.1rem;
+  color: #222222;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.refund-info-content p {
+  color: #666666;
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+/* Contact Section */
+.refund-contact-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.refund-contact-content {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.refund-contact-content h2 {
+  font-size: 2.5rem;
+  color: #222222;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.refund-contact-content p {
+  font-size: 1.2rem;
+  color: #666666;
+  margin-bottom: 3rem;
+}
+
+.refund-contact-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.refund-contact-option {
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.refund-contact-option:hover {
+  background: white;
+  border-color: #ff4c4c;
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.refund-contact-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.refund-contact-info h4 {
+  font-size: 1.3rem;
+  color: #222222;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.refund-contact-info p {
+  color: #ff4c4c;
+  font-weight: 600;
+  margin: 0 0 0.3rem 0;
+  font-size: 1.1rem;
+}
+
+.refund-contact-note {
+  font-size: 0.9rem;
+  color: #666666;
+  font-weight: normal;
+  font-style: italic;
+}
+
+/* Guarantee Section */
+.refund-guarantee-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #ff4c4c 0%, #e33f3f 100%);
+  color: white;
+  text-align: center;
+}
+
+.refund-guarantee-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.refund-guarantee-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.refund-guarantees {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.refund-guarantee-item {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 1rem 1.5rem;
+  border-radius: 25px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  font-weight: 600;
+}
+
+.guarantee-item-icon {
+  font-size: 1.2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+  .refund-faq-grid,
+  .refund-methods-grid,
+  .refund-info-cards,
+  .refund-contact-options,
+  .refund-guarantees {
+    grid-template-columns: 1fr;
+  }
+  
+  .refund-hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .refund-highlights {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .refund-hero-section,
+  .refund-faq-section,
+  .refund-methods-section,
+  .refund-timeline-section,
+  .refund-policy-section,
+  .refund-contact-section,
+  .refund-guarantee-section {
+    padding: 60px 0;
+  }
+  
+  .refund-container {
+    padding: 0 15px;
+  }
+  
+  .refund-hero-title {
+    font-size: 2rem;
+  }
+  
+  .refund-hero-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .refund-timeline {
+    gap: 1.5rem;
+  }
+  
+  .refund-timeline-item {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .refund-timeline::before {
+    display: none;
+  }
+  
+  .refund-timeline-number {
+    width: 50px;
+    height: 50px;
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .refund-hero-title {
+    font-size: 1.8rem;
+  }
+  
+  .refund-section-title {
+    font-size: 2rem;
+  }
+  
+  .refund-policy-section-title {
+    font-size: 1.3rem;
+  }
+  
+  .refund-update-info {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+  
+  .refund-policy-intro,
+  .refund-policy-section,
+  .refund-faq-card,
+  .refund-method-card,
+  .refund-contact-option {
+    padding: 1.5rem;
+  }
+  
+  .refund-info-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.8rem;
+  }
+}

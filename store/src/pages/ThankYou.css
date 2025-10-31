@@ -1,0 +1,243 @@
+/* src/pages/ThankYou.css */
+.checkout-page {
+  min-height: 100vh;
+  background: #fff7f6;
+  padding: 2rem 1rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.center {
+  text-align: center;
+  color: #666666;
+  font-size: 1.2rem;
+  padding: 3rem 2rem;
+}
+
+.thankyou-box {
+  background: #ffffff;
+  padding: 3rem 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.thankyou-box::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #ff4c4c, #e33f3f);
+}
+
+.thankyou-box h2 {
+  color: #222222;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, #ff4c4c, #e33f3f);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.thankyou-box > p {
+  color: #666666;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.thankyou-box strong {
+  color: #222222;
+  font-weight: 600;
+}
+
+.order-summary-brief {
+  background: rgba(255, 76, 76, 0.08);
+  border: 1px solid rgba(255, 76, 76, 0.15);
+  border-radius: 12px;
+  padding: 2rem;
+  margin: 2rem 0;
+  text-align: left;
+}
+
+.order-summary-brief p {
+  margin: 0.75rem 0;
+  color: #666666;
+  font-size: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(255, 76, 76, 0.1);
+}
+
+.order-summary-brief p:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.order-summary-brief strong {
+  color: #222222;
+  min-width: 80px;
+  margin-right: 1rem;
+}
+
+.thankyou-box a {
+  color: #ff4c4c;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 2px;
+}
+
+.thankyou-box a:hover {
+  color: #e33f3f;
+  border-bottom-color: #ff4c4c;
+}
+
+/* Success animation */
+@keyframes celebrate {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.thankyou-box {
+  animation: celebrate 0.6s ease-out;
+}
+
+/* Loading animation */
+@keyframes pulse {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.center {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* Mobile optimizations */
+@media (max-width: 767px) {
+  .checkout-page {
+    padding: 1rem 0.5rem;
+    align-items: flex-start;
+  }
+  
+  .thankyou-box {
+    padding: 2rem 1.5rem;
+    margin: 1rem 0;
+    border-radius: 12px;
+  }
+  
+  .thankyou-box h2 {
+    font-size: 2rem;
+  }
+  
+  .thankyou-box > p {
+    font-size: 1rem;
+  }
+  
+  .order-summary-brief {
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+  }
+  
+  .order-summary-brief p {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+  
+  .order-summary-brief strong {
+    margin-right: 0;
+  }
+}
+
+/* Tablet optimizations */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .thankyou-box {
+    max-width: 450px;
+    padding: 2.5rem 2rem;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .thankyou-box {
+    border-width: 3px;
+    border-color: #222222;
+  }
+  
+  .order-summary-brief {
+    border-width: 2px;
+    border-color: #ff4c4c;
+  }
+  
+  .thankyou-box a {
+    border-bottom-width: 3px;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .thankyou-box {
+    animation: none;
+  }
+  
+  .center {
+    animation: none;
+  }
+  
+  .thankyou-box a {
+    transition: none;
+  }
+}
+
+/* Print styles */
+@media print {
+  .checkout-page {
+    background: #ffffff;
+    padding: 0;
+  }
+  
+  .thankyou-box {
+    box-shadow: none;
+    border: 2px solid #222222;
+  }
+  
+  .thankyou-box a {
+    color: #222222;
+    text-decoration: underline;
+  }
+}
+
+/* Dark Mode Support - REMOVED */
+/* All dark mode related media queries have been removed as requested */
